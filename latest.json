@@ -1,10 +1,10 @@
 {
-  "versionName": "1.5.28",
-  "versionCode": 10528,
-  "tag": "v1.5.28",
-  "apk": "waqt-1.5.28-universal.apk",
-  "sha256": "bf3aad4e214d41ecf3ff1cffc447bcf401e3babc551ae980f6fae37521decab7",
+  "versionName": "1.5.29",
+  "versionCode": 10529,
+  "tag": "v1.5.29",
+  "apk": "waqt-1.5.29-universal.apk",
+  "sha256": "f8836a4edddba3c309d5e901364dbf32b78fd54984094b276a5d050b8702eb7a",
   "download": "https://github.com/mikan01/waqt-releases/releases/latest/download/waqt-latest.apk",
-  "downloadVersioned": "https://github.com/mikan01/waqt-releases/releases/download/v1.5.28/waqt-1.5.28-universal.apk",
-  "releasedAt": "2026-12-28T10:41:39Z"
+  "downloadVersioned": "https://github.com/mikan01/waqt-releases/releases/download/v1.5.29/waqt-1.5.29-universal.apk",
+  "releasedAt": "2026-12-31T03:38:24Z"
 }
